@@ -17,12 +17,12 @@ class _PrincipalPageState extends State<PrincipalPage> {
 
       appBar: AppBar(
         title: Text('Principal'),
-        backgroundColor: Color(0xFF1D1D1D),
+        backgroundColor: Color(0xFF1E8449),
         foregroundColor: Colors.white,
       ),
 
       // MENU LATERAL
-      // Aparece somente na tela inicial
+      // Aparece somente na tela principal
       drawer: pagina == 0
           ? Drawer(
               child: ListView(
@@ -30,7 +30,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
 
                   DrawerHeader(
                     decoration: BoxDecoration(
-                      color: Color(0xFF001D1D),
+                      color: Color(0xFF491E84),
                     ),
 
                     child: Text(
@@ -101,7 +101,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                   Icon(
                     Icons.waving_hand,
                     size: 70,
-                    color: Color(0xFF1D1D1D),
+                    color: Color(0xFF1E8449),
                   ),
 
                   SizedBox(height: 20),
@@ -111,7 +111,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                     style: TextStyle(
                       fontSize: 30,
                       fontWeight: FontWeight.bold,
-                      color: Color(0xFF001D1D),
+                      color: Color(0xFF491E84),
                     ),
                   ),
 
@@ -119,6 +119,9 @@ class _PrincipalPageState extends State<PrincipalPage> {
 
                   Text(
                     'Bem-vindo ao sistema!',
+                    style: TextStyle(
+                      color: Color(0xFF84491E),
+                    ),
                   ),
                 ],
               ),
@@ -136,7 +139,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                       Icon(
                         Icons.work,
                         size: 70,
-                        color: Color(0xFF1D1D00),
+                        color: Color(0xFF84491E),
                       ),
 
                       SizedBox(height: 20),
@@ -146,7 +149,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                         style: TextStyle(
                           fontSize: 28,
                           fontWeight: FontWeight.bold,
-                          color: Color(0xFF1D1D1D),
+                          color: Color(0xFF491E84),
                         ),
                       ),
 
@@ -171,7 +174,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                           Icon(
                             Icons.task,
                             size: 70,
-                            color: Color(0xFF001D1D),
+                            color: Color(0xFF491E84),
                           ),
 
                           SizedBox(height: 20),
@@ -181,7 +184,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                             style: TextStyle(
                               fontSize: 28,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xFF1D1D1D),
+                              color: Color(0xFF491E84),
                             ),
                           ),
 
@@ -189,6 +192,9 @@ class _PrincipalPageState extends State<PrincipalPage> {
 
                           Text(
                             'Aqui ficam suas tarefas.',
+                            style: TextStyle(
+                              color: Color(0xFF84491E),
+                            ),
                           ),
                         ],
                       ),
@@ -204,7 +210,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                           Icon(
                             Icons.person,
                             size: 70,
-                            color: Color(0xFF333333),
+                            color: Color(0xFF1E8449),
                           ),
 
                           SizedBox(height: 20),
@@ -214,7 +220,7 @@ class _PrincipalPageState extends State<PrincipalPage> {
                             style: TextStyle(
                               fontSize: 28,
                               fontWeight: FontWeight.bold,
-                              color: Color(0xFF1D1D1D),
+                              color: Color(0xFF491E84),
                             ),
                           ),
 
@@ -222,13 +228,15 @@ class _PrincipalPageState extends State<PrincipalPage> {
 
                           Text(
                             'Usuário CyberMind',
+                            style: TextStyle(
+                              color: Color(0xFF84491E),
+                            ),
                           ),
                         ],
                       ),
                     ),
 
       // MENU INFERIOR
-      // Aparece nas telas de Trabalho, Tarefas e Perfil
       bottomNavigationBar: pagina > 0
 
           ? BottomNavigationBar(
@@ -236,11 +244,9 @@ class _PrincipalPageState extends State<PrincipalPage> {
               currentIndex: pagina - 1,
 
               onTap: (index) {
-
                 setState(() {
                   pagina = index + 1;
                 });
-
               },
 
               items: [
@@ -248,27 +254,24 @@ class _PrincipalPageState extends State<PrincipalPage> {
                 BottomNavigationBarItem(
                   icon: Icon(
                     Icons.work,
-                    color: Color(0xFF1D1D00),
+                    color: Color(0xFF84491E),
                   ),
-
                   label: 'Trabalho',
                 ),
 
                 BottomNavigationBarItem(
                   icon: Icon(
                     Icons.task,
-                    color: Color(0xFF001D1D),
+                    color: Color(0xFF491E84),
                   ),
-
                   label: 'Tarefas',
                 ),
 
                 BottomNavigationBarItem(
                   icon: Icon(
                     Icons.person,
-                    color: Color(0xFF333333),
+                    color: Color(0xFF1E8449),
                   ),
-
                   label: 'Perfil',
                 ),
               ],
